@@ -1,0 +1,1 @@
+I wrote a case study to analyze the problem and solve it using the Lean Six Sigma methodology, using the DMAIC framework. The problem was clearly defined, and then subsequently measured, analyzed, improved, and controlled using the DMIAC methodology.
